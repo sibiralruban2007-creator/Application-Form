@@ -1,18 +1,18 @@
-# HTML Application Form
+# Fitness Gym – Application Form
 
 ## Project Description
 
-This project is a simple Application Form created using HTML. It is designed for RS Studio and displays a form where users can enter their personal information.
+This project is a simple Fitness Gym Application Form created using HTML. It is designed to provide a basic form interface for collecting personal information from users interested in a gym application.
 
 The project is developed using basic HTML elements and tags.
 
 ## Project Name
 
-RS Studio – Application Form
+Fitness Gym – Application Form
 
 ## Objective
 
-To create a simple and structured application form using HTML and understand how HTML form elements work.
+To create a simple and structured Fitness Gym Application Form using HTML and understand how HTML form elements work.
 
 ## Technologies Used
 
@@ -34,8 +34,8 @@ To create a simple and structured application form using HTML and understand how
 
 ## Project Features
 
-- RS Studio Logo
-- Studio Name and Application Form Heading
+- Fitness Gym Logo
+- Gym Name and Application Form Heading
 - Welcome Message
 - Personal Information Section
 - Full Name Input Field
@@ -43,14 +43,12 @@ To create a simple and structured application form using HTML and understand how
 
 ## Project Structure
 
-```text
-HTML-Application-Form/
+Fitness-Gym-Application-Form/
 │
 ├── index.html
 ├── README.md
-└── logo image (if stored separately)
-```
-
+└── logo image (<img width="1344" height="584" alt="image" src="https://github.com/user-attachments/assets/32b8bd5a-98f8-4598-935d-fa2bc32c8e46" />
+)
 ## How to Run the Project
 
 ### 1. Download or Clone the Repository
@@ -67,7 +65,7 @@ Open `index.html` in your web browser to view the application form.
 
 ## Project Output
 
-The output displays the RS Studio Application Form with a logo, welcome message, and personal information fields.
+The output displays the Fitness Gym Application Form with a gym logo, welcome message, and personal information fields.
 
 ## Author
 
